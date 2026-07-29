@@ -1,0 +1,54 @@
+/* General Page */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+/* Navigation Bar */
+.navbar {
+    margin-bottom: 20px;
+}
+
+/* Headings */
+h1, h2, h3 {
+    color: #0d6efd;
+    text-align: center;
+}
+
+/* Forms */
+form {
+    background-color: white;
+    padding: 20px;
+    border-radius: 5px;
+}
+
+/* Input Boxes */
+input,
+select,
+textarea {
+    margin-bottom: 10px;
+}
+
+/* Buttons */
+.btn {
+    margin-top: 10px;
+}
+
+/* Cards */
+.card {
+    margin-bottom: 20px;
+}
+
+/* Tables */
+table {
+    background-color: white;
+}
+
+/* Footer */
+footer {
+    margin-top: 30px;
+    padding: 15px;
+    text-align: center;
+}
